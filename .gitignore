@@ -1,0 +1,16 @@
+# Data (never commit data files)
+data/
+*.parquet
+*.duckdb
+*.csv
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
